@@ -12,6 +12,10 @@ body {
     padding: 0;
 }
 
+html {
+    overflow-x: hidden;
+}
+
 /* default: mobile first */
 .container {
     width: 100%;
@@ -19,11 +23,6 @@ body {
     padding: 0 15px;
 }
 
-@media (min-width: 576px) {
-    .container {
-        max-width: 540px;
-    }
-}
 
 /* Tablets */
 @media (min-width: 768px) {
@@ -46,9 +45,262 @@ body {
     }
 }
 
-/* Extra Large Desktops */
-@media (min-width: 1400px) {
-    .container {
-        max-width: 1320px;
+
+a {
+    text-decoration: none;
+}
+
+/* header */
+#main-header {
+    height: 80px;
+    background: rgba(250, 250, 250, 0.1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    /* padding: 20px; */
+    z-index: 100;
+}
+
+.nav .logo {
+    line-height: 80px;
+    text-transform: uppercase;
+    font-size: 32px;
+    font-weight: 800;
+    transition: 0.3s ease-in;
+    color: white;
+}
+
+.nav .logo b {
+    color: #d46045;
+}
+
+/* main menu css */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 97%;
+    flex-wrap: wrap;
+}
+
+.btn-generic {
+    background-color: #ed563b;
+    color: #faf5f4;
+    border: none;
+    padding: 14px 17px;
+    transition: 0.3s;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.main-menu .btn-generic:hover {
+    background-color: #f67558;
+}
+
+.btn-generic a {
+    color: #faf5f4;
+}
+
+.btn-generic a:hover {
+    color: #e23d1b;
+    opacity: 1;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+
+.main-menu ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+.main-menu ul li {
+    padding: 0 15px;
+}
+
+.main-menu ul li a {
+    color: rgb(235, 235, 246);
+}
+
+.main-menu ul li a.active {
+    color: #d46045
+}
+
+.main-menu ul li a:hover {
+    color: #d46045
+}
+
+.menu-trigger {
+    display: flex;
+    position: absolute;
+    right: 40px;
+    top: 23px;
+}
+
+.menu-trigger .fa-bars,
+.menu-trigger .fa-times {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: #191c2c;
+}
+
+.sticky-background {
+    background-color: white !important;
+    position: sticky !important;
+    color: rgb(35, 45, 57) !important;
+    transition: 0.4s;
+    box-shadow: 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* home/hero section */
+#home {
+    height: 100vh;
+    width: 100vw;
+}
+
+#v-background {
+    min-width: 100%;
+    min-height: 100vh;
+    max-width: 100%;
+    max-height: 100vh;
+    object-fit: cover;
+}
+
+.bg-overlay {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    bottom: 0;
+    background: rgba(35, 45, 57, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+}
+
+.bg-overlay h6 {
+    margin-top: 0px;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.bg-overlay em {
+    color: #ed563b;
+    font-style: normal;
+}
+
+.bg-overlay h2 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 84px;
+    text-transform: uppercase;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.bg-overlay .btn-generic a {
+    font-size: 15px;
+    color: white;
+    padding: 12px 20px;
+    font-weight: 400;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.bg-overlay .btn-generic a:hover {
+    background-color: #e76548;
+    color: white;
+}
+
+.bg-overlay .btn-generic:hover {
+    background-color: #e76548;
+    color: white;
+}
+
+/* tablets responsive css */
+@media(max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    .main-menu,
+    .main-menu ul {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background: white;
+        gap: 0;
+    }
+
+    .menu-trigger .fa-bars {
+        display: block;
+    }
+
+    .menu-trigger .fa-times {
+        display: block;
+    }
+
+    .main-menu ul li a {
+        color: rgb(35, 45, 57) !important;
+        padding: 14px 0;
+        display: block;
+        border-bottom: 1px solid #f5f4f9;
+    }
+
+    .main-menu ul li {
+        width: 100%;
+        background-color: rgb(255, 254, 252);
+        padding: 0;
+    }
+
+    .bg-overlay h6 {
+        margin-top: 25px;
+        font-size: 15px;
+    }
+
+    .bg-overlay h2 {
+        font-size: 65px;
+    }
+
+    .main-menu .btn-generic {
+        display: block;
+        width: 100%;
+    }
+
+    .main-menu[data-vissible="false"] {
+        display: none;
+    }
+
+    .menu-trigger i[data-vissible="false"] {
+        display: none;
+    }
+
+    .menu-trigger i[data-vissible="true"] {
+        display: block;
+    }
+
+    .menu-trigger i {
+        transition: all 0.3s;
     }
 }
+
+/* mobile responsive css  */
+@media(max-width: 576px) {}

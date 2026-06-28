@@ -27,6 +27,10 @@ const observer = new IntersectionObserver((enteries) => {
 
     const entery = enteries[0];
 
+    console.log("Top: ", entery.boundingClientRect.top)
+    console.log("Bottom: ", entery.boundingClientRect.bottom)
+    const top = entery.boundingClientRect.top;
+    const bottom = entery.boundingClientRect.bottom;
     // alert('yes')
     header.classList.toggle("sticky-background", !entery.isIntersecting);
 

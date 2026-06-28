@@ -290,7 +290,8 @@ p {
     align-items: center;
 }
 
-#about {
+#about,
+#classes {
     margin-bottom: 80px;
 }
 
@@ -330,6 +331,12 @@ p {
     color: #e23d1b;
 }
 
+h2 em {
+
+    font-style: normal;
+    color: #e23d1b;
+}
+
 #call-to-action .action-button {
     display: inline-block;
     font-size: 15px;
@@ -361,6 +368,307 @@ p {
     width: 750px;
     text-align: center;
     margin-inline: auto;
+}
+
+/* classes section */
+.tabs {
+    display: flex;
+    gap: 60px;
+}
+
+#tabs-menu {
+    list-style: none;
+}
+
+#tabs-menu li {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 30px;
+
+}
+
+#tabs-menu li a.active {
+    color: #ed563b;
+}
+
+#tabs-menu li a {
+    text-transform: capitalize;
+    width: 100%;
+    padding: 30px 30px;
+    display: inline-block;
+    background-color: #fff;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    font-size: 19px;
+    color: #232d39;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.tabs-content .tab-action {
+    display: inline-block;
+    font-size: 15px;
+    padding: 12px 20px;
+    background-color: #ed563b;
+    color: #fff;
+    text-align: center;
+    font-weight: 400;
+    text-transform: uppercase;
+    transition: all .3s;
+    border: none;
+}
+
+.tabs-content .tab-text {
+    font-size: 14px;
+    color: #7a7a7a;
+    margin-bottom: 28px;
+}
+
+.tabs-content .tab-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.tabs-content .tab-heading {
+    font-size: 23px;
+    font-weight: 700;
+    color: #232d39;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+#tabs-menu li a img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+#tabs-menu .view-all-button {
+    text-align: center;
+    padding: 20px 30px;
+    width: 100%;
+    border-radius: 5px;
+    display: inline-block;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    color: #fff;
+    font-size: 19px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    background-color: #ed563b;
+}
+
+#tab-2,
+#tab-3,
+#tab-4 {
+    display: none;
+}
+
+/* Classes schedule */
+#schedules {
+    background: url('https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg') center / cover no-repeat;
+    background-color: #191c2c;
+    padding: 0px 0px 140px 0px;
+}
+
+#schedules h2 {
+    color: white;
+}
+
+#schedules p {
+    color: #fff;
+}
+
+.schedule-days {
+    list-style: none;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.schedule-days li:last-child::after {
+    content: '';
+}
+
+.schedule-days li::after {
+    content: '/';
+    color: white;
+    margin-left: 10px;
+}
+
+.schedule-days li.active {
+    color: #ed563b;
+}
+
+.schedule-days li:hover {
+    color: #ed563b;
+}
+
+.schedule-days li {
+    display: inline-block;
+    color: white;
+    cursor: pointer;
+    position: relative;
+    margin-right: 10px;
+    font-size: 15px;
+    font-weight: 500;
+
+}
+
+.schedule-table table td {
+    color: #fff;
+    font-size: 13px;
+    text-transform: capitalize;
+    font-weight: 500;
+    letter-spacing: 0.25px;
+    height: 100px;
+    text-align: center;
+    border: 1px solid #fff;
+
+}
+
+.schedule-table table {
+    width: 85%;
+    border-collapse: collapse;
+    margin-inline: auto;
+}
+
+/* margin scaping to parent (this): section-heading was not taking margin
+solutions: hide overflow of parent or give it padding etc. */
+#schedules .container {
+    overflow: hidden;
+}
+
+img {
+    border-radius: 5px;
+}
+
+/* trainers section */
+.trainers .trainer-card .trainer-contact li a {
+    color: #232d39;
+    transition: all .3s;
+}
+
+.trainers .trainer-card .trainer-contact li a:hover {
+    color: #ed563b;
+}
+
+.trainers .trainer-card .trainer-contact li {
+
+    display: inline-block;
+    margin-right: 12px;
+}
+
+.trainers .trainer-card .trainer-contact {
+    list-style: none;
+}
+
+.trainers .trainer-card p {
+    margin-bottom: 20px;
+}
+
+.trainers .trainer-card .trainer-name {
+    font-size: 19px;
+    font-weight: 600;
+    color: #232d39;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+}
+
+.trainers .trainer-card .trainer-role {
+    font-size: 13px;
+    font-weight: 500;
+    color: #ed563b;
+    display: inline-block;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.trainers .trainer-card {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    border-radius: 5px;
+}
+
+.trainers {
+    display: flex;
+    justify-content: center;
+    gap: 60px
+}
+
+/* footer section */
+
+#contact-us {
+    margin-top: 140px;
+}
+
+.footer {
+    display: flex;
+}
+
+.footer .map {
+    width: 50%;
+}
+
+.footer .contact-form {
+    width: 50%;
+}
+
+.contact-form {
+    background: url('https://templatemo.com/templates/templatemo_548_training_studio/assets/images/contact-bg.jpg') center / cover no-repeat;
+    padding: 80px;
+}
+
+.contact-form .form-card {
+    border-radius: 5px;
+    padding: 40px;
+    background-color: white;
+}
+
+.footer-text {
+    padding: 30px 0;
+}
+
+.form-card .form-input {
+    color: #7a7a7a7a;
+    border: 1px solid #ddd;
+    padding: 0 10px;
+    height: 40px;
+    font-size: 13px;
+    width: 100%;
+}
+
+.form-card .send-btn:hover {
+    background-color: #f06f58;
+}
+
+
+.form-card .send-btn {
+    font-size: 13px;
+    padding: 11px 17px;
+    background-color: #ed563b;
+    color: #fff;
+    text-align: center;
+    font-weight: 400;
+    text-transform: uppercase;
+    transition: all .3s;
+    border: none;
+    outline: none;
+    margin-top: -8px;
+    cursor: pointer;
+}
+
+.form-card textarea {
+    min-height: 150px;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
 }
 
 /* tablets responsive css */
@@ -445,7 +753,6 @@ p {
     }
 
     /* call to action */
-
     #call-to-action .action-overlay {
         width: 90%;
     }
